@@ -1,0 +1,17 @@
+﻿@model loloprojetoesfiha.Models.Agenda
+@{
+    ViewData["Title"] = "Novo Cadastro";
+}
+<h2>Adicionar na Agenda</h2>
+<form asp-action="Criar" method="post">
+    <div class="mb-3">
+        <label>Nome:</label>
+        <input asp-for="Nome" class="form-control" />
+    </div>
+    <div class="mb-3">
+        <label>Telefone:</label>
+        <input asp-for="Telefone" class="form-control" />
+    </div>
+    <button type="submit" class="btn btn-success">Salvar na Agenda</button>
+    <a asp-action="Index" class="btn btn-light">Voltar</a>
+</form>
